@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Andreas
 
-<!--
-**googoose/googoose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!  
+I'm an engineer with a background in **automotive** and **e-mobility**, now exploring the intersection of **renewable energy**, **smart systems**, and **community-driven solutions**.
 
-Here are some ideas to get you started:
+💡 **What drives me**  
+- Turning technical challenges into practical solutions  
+- Combining engineering know-how with sustainability  
+- Creating systems that work for both people and the planet, using the combined intelligence of people and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 **On my GitHub you'll find**  
+- First steps in AI 
+- Templates for real-world applications  
+- Ideas that mix tech, law, and creativity  
+
+☕ Always happy to talk about **clean tech, EVs, or innovative projects** – feel free to reach out!
+
+- ⚡ Fun fact: I am a father of twins and travelled the world in a one year sabbatical. This showed my how precious our world is and drives the need to leave my kids a world that is still livable. 
